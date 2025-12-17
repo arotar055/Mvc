@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Історія покупок</title></head>
+<body>
+<h2>Історія покупок</h2>
+{% if not user %}
+<div style="color:red;font-weight:bold">
+    Ви повинні увійти до сайту, щоб переглянути історію замовлень
+</div>
+{% else %}
+<p>Вітаємо, {{ user }}! Тут буде ваша історія покупок.</p>
+{% endif %}
+</body>
+</html>

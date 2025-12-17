@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Повтор замовлення</title></head>
+<body>
+<h2>Повтор замовлення</h2>
+<p style="font-size:16px">{{ message }}</p>
+{% if 'додано' in message or 'повторене' in message %}
+<button>Так</button>
+<button>Ні</button>
+{% endif %}
+</body>
+</html>
